@@ -1,5 +1,3 @@
-<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Stay privacy policy</title>
-<style>body{margin:0;background:#FFFCF5;color:#2B1710;font:17px/1.6 system-ui,"Segoe UI",sans-serif}main{max-width:660px;margin:0 auto;padding:48px 24px 80px}h1{font-size:32px;line-height:1.2;margin:0 0 4px}h2{font-size:21px;margin:32px 0 6px}p,ul{margin:0 0 12px}ul{padding-left:22px}li{margin:4px 0}a{color:#1F6B52}.when{color:#6B5546}</style><main>
 <h1>Stay privacy policy</h1><p class="when">In effect from December 30, 2026</p>
 <p>Stay is a Chrome extension that watches spots you choose on web pages and alerts you when they change. It does its work on your computer. The developer never receives your data.</p>
 <h2>What Stay reads</h2>
